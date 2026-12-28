@@ -8,7 +8,7 @@ app = FastAPI(title="App 1")
 @app.get("/app1/")
 def root():
     return {
-       "app": "Service 2 (Users/Frontend)",
+       "app": "Service 2 (Users/Frontend)"
     }
 
 
