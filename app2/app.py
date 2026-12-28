@@ -1,11 +1,11 @@
 import socket
 from fastapi import FastAPI
 
-app = FastAPI(title="App 1")
+app = FastAPI(title="App 2")
 
 
-@app.get("/app1")
-@app.get("/app1/")
+@app.get("/app2")
+@app.get("/app2/")
 def root():
     return {
        "app": "Service 2 (Users/Frontend)"
