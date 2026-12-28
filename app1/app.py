@@ -8,8 +8,8 @@ app = FastAPI(title="App 1")
 @app.get("/app1/")
 def root():
     return {
-        "app": "Service 1 (Users/Frontend)",
-        "task_ip": socket.gethostbyname(socket.gethostname()),
+       "app": "Service 1 (Users/Frontend)",
+        "container_host": socket.gethostname()
     }
 
 

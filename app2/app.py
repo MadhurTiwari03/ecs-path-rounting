@@ -1,15 +1,15 @@
 import socket
 from fastapi import FastAPI
 
-app = FastAPI(title="App 2")
+app = FastAPI(title="App 1")
 
 
-@app.get("/app2")
-@app.get("/app2/")
+@app.get("/app1")
+@app.get("/app1/")
 def root():
     return {
-        "app": "Service 2 (Orders/Backend)",
-        "task_ip": socket.gethostbyname(socket.gethostname()),
+       "app": "Service 2 (Users/Frontend)",
+        "container_host": socket.gethostname()
     }
 
 
